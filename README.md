@@ -26,10 +26,7 @@ I build practical web products with a focus on clean user experiences, reliable 
 
 ## GitHub at a glance
 
-<p>
-  <img src="https://github-readme-stats.vercel.app/api?username=anshusagar&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" alt="Anshu's GitHub statistics" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=anshusagar&layout=compact&hide_border=true&theme=transparent" alt="Anshu's most-used languages" height="165" />
-</p>
+[![View GitHub profile](https://img.shields.io/badge/GitHub-View%20my%20profile-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Anshusagar)
 
 <p>
   <img src="https://streak-stats.demolab.com?user=anshusagar&hide_border=true&theme=transparent" alt="Anshu's GitHub contribution streak" />
