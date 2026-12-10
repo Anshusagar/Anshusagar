@@ -1,22 +1,40 @@
-<h1 align="center">Hi 👋, I'm Anshu Sagar</h1>
-<h3 align="center">A web developer 👨🏻‍💻 . I'm a creative problem solving enthusiast and a product guy, with a constantly growing love for products.I'm proud to say that I can succesfully center an element with css. Beside's Hacking stuff, I play TPP gaming.</h3>
+# Hi, I'm Anshu Sagar 👋
 
-- 👨‍💻 All of my projects are available at [https://anshu-sagar.netlify.app/](https://anshu-sagar.netlify.app/)
+### Full-stack developer • Product-minded builder • Lifelong learner
 
-- 💬 Ask me about **React , JavaScript**
+I build practical web products with a focus on clean user experiences, reliable APIs, and thoughtful engineering. I enjoy turning ambiguous ideas into simple, useful software—and yes, I can successfully center an element with CSS.
 
-- 📫 How to reach me <a>yuvraaj.anshu@gmail.com</a>
+- 🔭 Exploring full-stack development, AI-powered products, and scalable systems
+- 🧩 Strongest with **React, JavaScript, Node.js, and modern web technologies**
+- 🌱 Always learning, experimenting, and shipping
+- 🎮 Outside of code: gaming and discovering new ideas
+- 🌐 Portfolio: [anshu-sagar.netlify.app](https://anshu-sagar.netlify.app/)
+- 💬 Ask me about **React, JavaScript, frontend architecture, or building products**
+- 📫 Reach me at [yuvraaj.anshu@gmail.com](mailto:yuvraaj.anshu@gmail.com)
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://www.linkedin.com/in/anshu-sagar-77691876/" target="blank"><img align="center" src="https://img.icons8.com/cute-clipart/64/000000/linkedin.png" alt="https://www.linkedin.com/in/anshu-sagar-77691876/" height="40" width="40" /></a>
+## Connect with me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/anshu-sagar-77691876/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-111827?style=for-the-badge&logo=google-chrome&logoColor=white)](https://anshu-sagar.netlify.app/)
+[![Email](https://img.shields.io/badge/Email-Say%20hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:yuvraaj.anshu@gmail.com)
+
+## Tech I work with
+
+<p>
+  <img src="https://skillicons.dev/icons?i=js,react,nodejs,express,redux,html,css,mongodb,mysql,jest,cypress,postman,bootstrap,git" alt="JavaScript, React, Node.js, Express, Redux, HTML, CSS, MongoDB, MySQL, Jest, Cypress, Postman, Bootstrap and Git" />
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://getbootstrap.com" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.cypress.io" target="_blank"> <img src="https://raw.githubusercontent.com/simple-icons/simple-icons/6e46ec1fc23b60c8fd0d2f2ff46db82e16dbd75f/icons/cypress.svg" alt="cypress" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://heroku.com" target="_blank"> <img src="https://www.vectorlogo.zone/logos/heroku/heroku-icon.svg" alt="heroku" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://jestjs.io" target="_blank"> <img src="https://www.vectorlogo.zone/logos/jestjsio/jestjsio-icon.svg" alt="jest" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://redux.js.org" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redux/redux-original.svg" alt="redux" width="40" height="40"/> </a> </p>
+## GitHub at a glance
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=anshusagar&show_icons=true&locale=en&layout=compact" alt="anshusagar" /></p>
+<p>
+  <img src="https://github-readme-stats.vercel.app/api?username=anshusagar&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" alt="Anshu's GitHub statistics" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=anshusagar&layout=compact&hide_border=true&theme=transparent" alt="Anshu's most-used languages" height="165" />
+</p>
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=anshusagar&show_icons=true&locale=en" alt="anshusagar" /></p>
+<p>
+  <img src="https://streak-stats.demolab.com?user=anshusagar&hide_border=true&theme=transparent" alt="Anshu's GitHub contribution streak" />
+</p>
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=anshusagar&" alt="anshusagar" /></p>
+---
+
+<sub>Building useful things, learning in public, and improving one commit at a time.</sub>
