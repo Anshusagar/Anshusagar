@@ -1,49 +1,62 @@
 # Hi, I'm Anshu Sagar 👋
 
-### Full-stack developer • Product-minded builder • Lifelong learner
+## Full Stack Engineer | React • Next.js • Node.js
 
-I build practical web products with a focus on clean user experiences, reliable APIs, and thoughtful engineering. I enjoy turning ambiguous ideas into simple, useful software—and yes, I can successfully center an element with CSS.
+I’m a product-minded software engineer who builds accessible, reliable, and user-focused web applications. I enjoy working across the stack—from responsive interfaces and design systems to REST APIs, analytics, and access control.
 
-- 🔭 Exploring full-stack development, AI-powered products, and scalable systems
-- 🧩 Strongest with **React, JavaScript, Node.js, and modern web technologies**
-- 🌱 Always learning, experimenting, and shipping
-- 🎮 Outside of code: gaming and discovering new ideas
-- 🌐 Portfolio: [anshu-sagar.netlify.app](https://anshu-sagar.netlify.app/)
-- 💬 Ask me about **React, JavaScript, frontend architecture, or building products**
-- 📫 Reach me at [yuvraaj.anshu@gmail.com](mailto:yuvraaj.anshu@gmail.com)
+Currently, I’m working at **Emids** as a **Full Stack Engineer / Frontend Developer**, where I help build coaching-platform experiences that are easier to use, more resilient, and more accessible.
+
+[LinkedIn](https://www.linkedin.com/in/anshu-sagar-77691876/) · [Portfolio](https://anshu-sagar.netlify.app/) · [Email me](mailto:yuvraaj.anshu@gmail.com)
+
+## Why teams enjoy working with me
+
+- 🎯 **Product-focused:** I connect engineering decisions to user needs and business outcomes.
+- 🧱 **End-to-end ownership:** Comfortable building UI, APIs, integrations, analytics, and access-control flows.
+- ♿ **Accessibility-minded:** Experienced in building interfaces aligned with WCAG standards.
+- 📈 **Impact-oriented:** Improved service availability by **30%**, increased product interaction by **40%**, and reduced user complaints by **25%** in recent work.
+- 🤝 **Collaborative:** I value clear communication, maintainable code, and continuous learning.
 
 ## Professional experience
 
-### Emids — Full Stack Engineer / Frontend Developer
+### Emids · Full Stack Engineer / Frontend Developer
 **September 2023 – Present** · Bengaluru, India
 
-- Build and enhance coaching-platform experiences using **Next.js, TypeScript, Redux, REST APIs, and Amplitude**.
-- Designed responsive UI layouts that improved Coaching Hub interaction and navigation efficiency.
-- Developed API workflows for session cancellations, improving system resilience and reducing user complaints.
-- Implemented membership-based access control to protect restricted content.
-- Improved accessibility with **WCAG-compliant** interfaces and custom event monitoring.
+- Build coaching-platform features with **Next.js, TypeScript, Redux, REST APIs, and Amplitude**.
+- Integrated web APIs that improved service availability by **30%** and user satisfaction.
+- Designed responsive Coaching Hub layouts that increased interaction by **40%**.
+- Developed session-cancellation APIs that improved resilience and reduced complaints by **25%**.
+- Implemented membership-based access control and event monitoring for secure, measurable user experiences.
+- Improved usability through WCAG-aligned development and accessibility practices.
 
-### Capgemini — Software Engineer
+### Capgemini · Software Engineer
 **June 2021 – August 2023** · Karnataka, India · Hybrid
 
-- Developed and supported production web applications using JavaScript, HTML5, and modern frontend technologies.
-- Collaborated across teams to deliver maintainable, user-focused software solutions.
+- Developed and supported production web applications with JavaScript, HTML5, and modern frontend technologies.
+- Worked with cross-functional teams to deliver maintainable, user-focused software.
 
-## Connect with me
+## Selected work
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/anshu-sagar-77691876/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-111827?style=for-the-badge&logo=google-chrome&logoColor=white)](https://anshu-sagar.netlify.app/)
-[![Email](https://img.shields.io/badge/Email-Say%20hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:yuvraaj.anshu@gmail.com)
+| Project | What it demonstrates |
+| --- | --- |
+| [OCR](https://github.com/Anshusagar/OCR) | JavaScript-based image text extraction using Tesseract |
+| [FitnessBlender](https://github.com/Anshusagar/FitnessBlender) | Responsive product experience with cart, scheduling, and booking flows |
+| [Engagebay](https://github.com/Anshusagar/Engagebay) | CRM-style product interface and full-stack application development |
 
-## Tech I work with
+## Technical toolkit
 
 <p>
-  <img src="https://skillicons.dev/icons?i=js,react,nodejs,express,redux,html,css,mongodb,mysql,jest,cypress,postman,bootstrap,git" alt="JavaScript, React, Node.js, Express, Redux, HTML, CSS, MongoDB, MySQL, Jest, Cypress, Postman, Bootstrap and Git" />
+  <img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,nodejs,express,redux,html,css,mongodb,mysql,jest,cypress,postman,git" alt="JavaScript, TypeScript, React, Next.js, Node.js, Express, Redux, HTML, CSS, MongoDB, MySQL, Jest, Cypress, Postman and Git" />
 </p>
 
-## GitHub at a glance
+## Let’s build something useful
 
-View my [GitHub profile](https://github.com/Anshusagar)
+I’m open to conversations about **full-stack engineering, frontend architecture, accessible product development, and interesting software problems**.
+
+- 💼 [Connect with me on LinkedIn](https://www.linkedin.com/in/anshu-sagar-77691876/)
+- 🌐 [Explore my portfolio](https://anshu-sagar.netlify.app/)
+- 📫 [Send me an email](mailto:yuvraaj.anshu@gmail.com)
+
+## GitHub activity
 
 <p>
   <img src="https://streak-stats.demolab.com?user=anshusagar&hide_border=true&theme=transparent" alt="Anshu's GitHub contribution streak" />
